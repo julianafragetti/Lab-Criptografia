@@ -27,3 +27,12 @@ Com a senha recuperada, utilizei a ferramenta **OpenSSL** para descriptografar o
 
 ## 🎯 Conclusão e Aprendizados
 O sucesso na recuperação dos dados demonstrou que a segurança baseada apenas em "obscuridade" (esconder arquivos) é ineficaz. Este laboratório reforçou habilidades práticas em manipulação de arquivos via linha de comando Linux, análise de criptografia e uso de padrões simétricos modernos.
+---
+## 🛡️ Bônus: Verificação de Integridade (Hashing)
+
+Nesta etapa, utilizei algoritmos de **Hashing** para garantir que os arquivos não foram alterados.
+
+- **Ferramenta:** `sha256sum`
+- **O que foi feito:** Gerado o hash SHA-256 de dois arquivos. Mesmo que o conteúdo pareça idêntico visualmente, o comando `cmp` provou que as assinaturas digitais eram diferentes, confirmando que a integridade de um deles foi comprometida.
+
+![Lab Hashing](./images/lab_hashing.png)
