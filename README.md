@@ -17,13 +17,13 @@ O arquivo oculto revelou uma mensagem cifrada. Utilizei o comando `tr` (translat
 * **Comando:** `cat .leftShift3 | tr "d-za-cD-ZA-C" "a-zA-Z"`
 * **Resultado:** Descoberta da senha mestra `ettubrute`.
 
-![Quebra da Cifra e Revelação da Senha](images/labcripto2.png)
+![Quebra da Cifra e Revelação da Senha](images/labcripto4.png)
 
 ### 3. Descriptografia Profissional com OpenSSL
 Com a senha recuperada, utilizei a ferramenta **OpenSSL** para descriptografar o arquivo de dados principal utilizando o algoritmo **AES-256-CBC**.
 * **Comando:** `openssl aes-256-cbc -pbkdf2 -a -d -in Q1.encrypted -out Q1.recovered -k ettubrute`
 
-![Recuperação de Dados Final](images/labcripto3.png)
+![Recuperação de Dados Final](images/labcripto6.png)
 
 ## 🎯 Conclusão e Aprendizados
 O sucesso na recuperação dos dados demonstrou que a segurança baseada apenas em "obscuridade" (esconder arquivos) é ineficaz. Este laboratório reforçou habilidades práticas em manipulação de arquivos via linha de comando Linux, análise de criptografia e uso de padrões simétricos modernos.
